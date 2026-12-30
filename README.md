@@ -10,9 +10,9 @@ I build practical, offline-first **Windows desktop software**, **AI automation a
 
 ---
 
-## Featured Open-Source Software Portfolio (10 Independent Projects)
+## Featured Open-Source Software Portfolio (11 Independent Projects)
 
-All 10 repositories below are original, independently developed open-source projects with automated tests, genuine UI screenshots, MIT licenses, and versioned `v1.0.0` releases:
+All 11 repositories below are original, independently developed open-source projects with automated tests, genuine UI screenshots, MIT licenses, and versioned `v1.0.0` releases:
 
 | # | Project | Category | Key Capabilities | Release |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ All 10 repositories below are original, independently developed open-source proj
 | 3 | [**ModelDock**](https://github.com/mdrakibasr/modeldock) | Local AI Dashboard | Live CPU/RAM/NVIDIA VRAM telemetry, Ollama discovery, Hugging Face GGUF search, token/s benchmarking | [`v1.0.0`](https://github.com/mdrakibasr/modeldock/releases/tag/v1.0.0) |
 | 4 | [**KnowledgeDock AI**](https://github.com/mdrakibasr/knowledgedock-ai) | Local RAG Assistant | Offline PDF/MD/TXT/CSV indexing, TF-IDF semantic search, verbatim source citations, prompt-injection isolation | [`v1.0.0`](https://github.com/mdrakibasr/knowledgedock-ai/releases/tag/v1.0.0) |
 | 5 | [**BizLedger**](https://github.com/mdrakibasr/bizledger) | Business Software | Offline SQLite invoicing, inventory & low-stock alerts, ReportLab PDF invoices, CSV export, DB backup/restore | [`v1.0.0`](https://github.com/mdrakibasr/bizledger/releases/tag/v1.0.0) |
+| 6 | [**LeadPulse CRM**](https://github.com/mdrakibasr/leadpulse-crm) | CRM & Sales Pipeline | Offline-first 5-stage Kanban sales pipeline, lead database, follow-up reminders, CSV/PDF reports, SQLite backup | [`v1.0.0`](https://github.com/mdrakibasr/leadpulse-crm/releases/tag/v1.0.0) |
 | 6 | [**DocForge**](https://github.com/mdrakibasr/docforge) | PDF Toolkit | Offline PDF merge, split, rotate, lossless compression, image-to-PDF, text extraction, SQLite history | [`v1.0.0`](https://github.com/mdrakibasr/docforge/releases/tag/v1.0.0) |
 | 7 | [**PanoForge**](https://github.com/mdrakibasr/panoforge) | 360° Panorama | Interactive 360° canvas viewer, NumPy equirectangular-to-cubemap projection, nadir patching, tour export presets | [`v1.0.0`](https://github.com/mdrakibasr/panoforge/releases/tag/v1.0.0) |
 | 8 | [**PixelBatch Studio**](https://github.com/mdrakibasr/pixelbatch-studio) | Batch Imaging | Multithreaded Pillow image resize, WebP/JPEG/PNG/TIFF conversion, watermarking, EXIF strip, ZIP export | [`v1.0.0`](https://github.com/mdrakibasr/pixelbatch-studio/releases/tag/v1.0.0) |
